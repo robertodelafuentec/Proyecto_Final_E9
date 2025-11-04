@@ -1,0 +1,104 @@
+
+
+.emprendedores {
+    padding: 2rem 1rem;
+    background-color: var(--gris);
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+}
+
+.emprendedores h1 {
+    grid-column: 1 / -1;
+    text-align: left;
+    font-size: 1.8rem;
+    margin-bottom: 1rem;
+}
+
+/* CARD */
+.card {
+    background-color: #fffaf7;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 1.5rem;
+    border-radius: 10px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.card img {
+    width: 35%;
+    border-radius: 10px;
+    object-fit: cover;
+}
+
+.card-texto {
+    flex: 1;
+}
+
+.card-texto h2 {
+    color: var(--texto);
+    margin-bottom: 0.5rem;
+}
+
+.card-texto p {
+    color: var(--texto);
+    line-height: 1.6;
+    margin-bottom: 1rem;
+}
+
+.card-texto button {
+    background-color: var(--primario);
+    color: white;
+    border: none;
+    padding: 0.7rem 1.5rem;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+/* size rebalance */
+@media (max-width: 767px) {
+    .card {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .card img {
+        width: 100%;
+    }
+}
+
+@media (min-width: 768px) and (max-width: 1023px) {
+    .emprendedores {
+        grid-template-columns: repeat(2, 1fr); 
+    }
+
+    .card {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .card img {
+        width: 100%;
+        max-height: 280px;
+    }
+}
+
+/* ==== PC / Escritorio ==== */
+@media (min-width: 1024px) {
+    .emprendedores {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .card {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .card img {
+        width: 100%;
+        max-height: 260px;
+    }
+}
